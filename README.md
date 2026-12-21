@@ -2,7 +2,7 @@
 
 ## Hola, soy Carlos 👋
 
-Desarrollador Full Stack en Lima, Perú. Egresado de Computación e Informática en Cybertech y fundador de **Al Toque Sistemas**, donde hago sistemas y páginas web para negocios reales: restaurantes, servicios técnicos y eventos.
+Desarrollador Full Stack en Lima, Perú. Egresado de Computación e Informática en Cibertec y fundador de **Al Toque Sistemas**, donde hago sistemas y páginas web para negocios reales: restaurantes, servicios técnicos y eventos.
 
 ### Proyectos destacados
 
@@ -42,4 +42,4 @@ APIs REST · JPA/Hibernate · Entity Framework · MVC · principios SOLID
 
 ### Contacto
 
-📧 cmmbccss@gmail.com · 📍 Lima, Perú
+📧 cmmbccss@gmail.com · 📍 San Miguel, Lima · 🔗 LinkedIn: Carlos Manuel Mosquera Blanco
